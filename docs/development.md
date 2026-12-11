@@ -2,14 +2,21 @@
 
 ## Building from source
 
-Wasm3 is the `external/wasm3` submodule, so a plain clone has nothing to compile:
+Wasm3 is the `external/wasm3` submodule. For a fresh checkout, clone with
+submodules and enter the project directory:
 
 ```sh
 git clone --recurse-submodules https://github.com/wasm3/pywasm3
-git submodule update --init --recursive   # if already cloned without it
+cd pywasm3
 ```
 
-Then `pip install .` or `uv build`. An sdist ships wasm3's sources, so
+If you already cloned without submodules, run this from the checkout:
+
+```sh
+git submodule update --init --recursive
+```
+
+From the checkout, run `pip install .` or `uv build`. An sdist ships wasm3's sources, so
 `pip install pywasm3 --no-binary pywasm3` needs no submodule handling.
 
 ## Tests and checks
